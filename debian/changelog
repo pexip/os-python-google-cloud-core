@@ -1,0 +1,5 @@
+python-google-cloud-core (2.5.0-0+pexip24u1) pexip; urgency=medium
+
+  * Prepare Pexip Packaging
+
+ -- Mark Hymers <mark.hymers@pexip.com>  Mon, 13 Apr 2026 16:23:56 +0000
