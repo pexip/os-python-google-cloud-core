@@ -1,5 +1,5 @@
 Source: python-google-cloud-core
-Section: unknown
+Section: python
 Priority: optional
 Maintainer: Pexip AS <packaging@pexip.com>
 Rules-Requires-Root: no
@@ -8,8 +8,10 @@ Build-Depends:
  dh-sequence-python3,
  python3-setuptools,
  python3-all,
+ python3-google-api-core,
+ python3-google-auth,
 Standards-Version: 4.7.2
-Homepage: <insert the upstream URL, if relevant>
+Homepage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-core
 Vcs-Browser: https://github.com/pexip/os-python-google-cloud-core
 Vcs-Git: https://github.com/pexip/os-python-google-cloud-core.git
 
@@ -18,10 +20,8 @@ Architecture: all
 Depends:
  ${python3:Depends},
  ${misc:Depends},
-Suggests:
- python-python-google-cloud-core-doc,
-Description: <insert up to 60 chars description> (Python 3)
- <Insert long description, indented with spaces.>
+Description: Common helpers for google cloud packages
+ This library is not meant to stand-alone. Instead it defines common helpers
+ (e.g. base ``Client`` classes) used by all of the google-cloud-* packages.
  .
  This package installs the library for Python 3.
-
